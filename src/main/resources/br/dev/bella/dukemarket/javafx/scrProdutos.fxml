@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="518.0" prefWidth="815.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.dev.bella.dukemarket.javafx.controller.ScrProdutosController">
+   <children>
+      <AnchorPane layoutX="-14.0" prefHeight="288.0" prefWidth="815.0" style="-fx-background-color: yellow;">
+         <children>
+            <TableView layoutX="47.0" layoutY="14.0" prefHeight="200.0" prefWidth="696.0">
+               <columns>
+                  <TableColumn fx:id="tcoId" prefWidth="75.0" text="Id" />
+                  <TableColumn fx:id="tcoCodBarras" prefWidth="75.0" text="Cod.Barras" />
+                  <TableColumn fx:id="tcoDescricao" prefWidth="75.0" text="Descrição" />
+                  <TableColumn fx:id="tcoQtd" prefWidth="75.0" text="Qtd." />
+                  <TableColumn fx:id="tcoValorCompra" prefWidth="75.0" text="\$ Compra" />
+                  <TableColumn fx:id="tcoValorVenda" prefWidth="75.0" text="\$ Venda" />
+                  <TableColumn fx:id="tcoDataCadastro" prefWidth="75.0" text="Data Cadastro" />
+               </columns>
+            </TableView>
+         </children></AnchorPane>
+      <AnchorPane layoutX="542.0" layoutY="303.0" prefHeight="200.0" prefWidth="273.0" style="-fx-background-color: pink;" />
+      <AnchorPane layoutX="14.0" layoutY="302.0" prefHeight="202.0" prefWidth="520.0" style="-fx-background-color: blue;">
+         <children>
+            <Label fx:id="txtId" layoutX="66.0" layoutY="14.0" prefHeight="25.0" prefWidth="131.0" style="-fx-background-color: white;" textFill="WHITE" />
+            <TextField fx:id="txtId" layoutX="25.0" layoutY="14.0" mouseTransparent="true" prefHeight="25.0" prefWidth="27.0" text="ID" />
+         </children></AnchorPane>
+   </children>
+</AnchorPane>

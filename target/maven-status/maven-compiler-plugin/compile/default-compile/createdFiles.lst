@@ -1,0 +1,8 @@
+module-info.class
+br\dev\bella\dukemarket\javafx\PrimaryController.class
+br\dev\bella\dukemarket\javafx\model\Produto.class
+connection\MySQLConnection.class
+br\dev\bella\dukemarket\javafx\controller\MenuPrincipalController.class
+br\dev\bella\dukemarket\javafx\App.class
+br\dev\bella\dukemarket\javafx\DAO\ProdutoDAO.class
+br\dev\bella\dukemarket\javafx\SecondaryController.class
